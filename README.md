@@ -2,6 +2,41 @@
 ## Atividade 1
 ### Passo a passo para o Desafio 1 — Aumentar/Diminuir Fonte
 
+Identificar os elementos de texto
+
+Determinar quais partes da página terão o tamanho da fonte ajustado (por exemplo: todo o corpo do texto ou apenas áreas específicas).
+Definir um tamanho de fonte inicial
+
+Estabelecer um valor padrão que será usado como base para os ajustes.
+Criar controles de interação
+
+Adicionar dois botões ou links visíveis:
+Um para Aumentar o tamanho da fonte.
+Outro para Diminuir o tamanho da fonte.
+Armazenar o tamanho atual da fonte
+
+Manter um valor que represente o tamanho atual, para que os ajustes sejam feitos de forma incremental.
+Ação de Aumentar
+
+Quando o botão de aumento for acionado:
+Incrementar o valor do tamanho da fonte.
+Aplicar o novo valor aos elementos de texto selecionados.
+Ação de Diminuir
+
+Quando o botão de diminuição for acionado:
+Reduzir o valor do tamanho da fonte.
+Aplicar o novo valor aos elementos de texto selecionados.
+Definir limites
+
+Impedir que o tamanho da fonte fique muito pequeno ou muito grande, garantindo legibilidade.
+Atualizar a interface
+
+Garantir que a mudança seja refletida imediatamente na página.
+(Opcional) Salvar preferência do usuário
+
+Armazenar o tamanho escolhido em um cookie ou no armazenamento local do navegador, para manter a configuração em visitas futuras.
+
+
 
 - *Faça o fork do projeto em:*
 	``` bash 
