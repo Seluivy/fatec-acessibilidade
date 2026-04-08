@@ -1,7 +1,7 @@
 # Projeto base para aula de Acessibilidade
 ## Atividade 1
 ### Passo a passo para o Desafio 1 — Aumentar/Diminuir Fonte
-
+ATVIDADE 01
 Identificar os elementos de texto
 
 Determinar quais partes da página terão o tamanho da fonte ajustado (por exemplo: todo o corpo do texto ou apenas áreas específicas).
@@ -23,125 +23,27 @@ Incrementar o valor do tamanho da fonte.
 Aplicar o novo valor aos elementos de texto selecionados.
 Ação de Diminuir
 
-Quando o botão de diminuição for acionado:
-Reduzir o valor do tamanho da fonte.
-Aplicar o novo valor aos elementos de texto selecionados.
-Definir limites
+ATIVIDADE 02
+Guia de Contraste de Cores (Acessibilidade)
+Este guia explica como garantir que o texto e os elementos visuais de uma página HTML sejam legíveis para todos os usuários, incluindo pessoas com baixa visão ou daltonismo, seguindo as diretrizes WCAG.
+📝 Passo a Passo para Contraste Acessível
+Entenda a Regra Básica (WCAG AA):
+Texto Normal (< 24px ou < 18.5px em negrito): Razão de contraste mínima de 4.5:1 entre texto e fundo.
+Texto Grande (≥ 24px ou ≥ 18.5px em negrito): Razão de contraste mínima de 3:1.
+Componentes Gráficos (Ícones/Bordas): Razão mínima de 3:1.
+Escolha as Cores (Fundo e Texto):
+Utilize combinações de alto contraste: texto escuro em fundo claro ou texto claro em fundo escuro.
+Evite combinar cores que causam baixa legibilidade, como vermelho/verde ou azul/amarelo, especialmente para daltônicos.
+Use Ferramentas de Verificação:
+Inspetor do Navegador: No Chrome/Firefox, use o inspetor de elementos para checar o contraste na aba de estilos.
+WebAIM Contrast Checker: Use sites como o WebAIM para colar os códigos hexadecimais (ex: #FFFFFF) e verificar se passa nos testes AA ou AAA.
+Plugins de Design: No Figma, use plugins de contraste para validar a paleta antes de codificar.
+Ajuste o Contraste:
+Se o contraste for baixo, aumente a luminosidade do texto claro ou diminua a luminosidade do texto escuro.
+Se a combinação não passar, procure uma tonalidade similar, mas mais clara ou escura, que atenda à proporção 4.5:1.
+Valide o Resultado Final:
+Use extensões como WAVE ou Axe DevTools para validar a página inteira de uma vez e identificar automaticamente problemas de contraste.
 
-Impedir que o tamanho da fonte fique muito pequeno ou muito grande, garantindo legibilidade.
-Atualizar a interface
-
-Garantir que a mudança seja refletida imediatamente na página.
-(Opcional) Salvar preferência do usuário
-
-Armazenar o tamanho escolhido em um cookie ou no armazenamento local do navegador, para manter a configuração em visitas futuras.
 
 
-
-- *Faça o fork do projeto em:*
-	``` bash 
-    https://github.com/sandro-sa/fatec-acessibilidade 
-  ```
-- *Copiando o projeto para o meu computador:*
-  - No seu computador em meus documentos, crie um pasta de nome worksapce #Essa é uma boa pratica de organização de projetos
-  - Dentro da pasta workspace criar uma nova pasta de nome acessibilidade.
-  - C:\Documentos\Workspace\Acessibilidade # Aqui temos o caminho para o diretório acessibilidade
-  - Abra o terminal\bash\powershell neste diretório
-	- Agora no seu navegador abra o seu GitHub no repositório fatec-acessibilidade **//Atenção aqui precisa ser seu o repositório, de outra pessoa não vai dar certo.**
-	- No botão ``<>Code`` selecione ``HTTPS`` em seguida copie o link abaixo **//Não esqueça de selecionar HTTPS antes de copiar**
-	- Agora de volta ao seu computador no terminal|bash|powershell na pasta acessibilidade digite.
-     ```bash
-       git clone COLE_O_LINK_COPIADO
-     ````
-	- Se você estive no bash ou powershell digite "ls" **//Esse comando lista os diretórios, se tudo estiver certo, deve estar ai o diretório fatec-acessibilidade**
-	- Digite ``cd fatec-acessibilidade``  **//Esse comando faz você entra no diretório fatec-acessibilidade**
-	- Dentro do diretório digite ``code .`` **//Esse comando abre o vscode no diretório fatec-acessibilidade  (Não esqueça do espaço e o ponto no comando)**
-  -
- > Este comando lista todas as branches (Só deve aparecer a branch main) neste momento
-  ```bash
-    git branch -a
-  ```
-  - Crie uma branch com o nome atividade-1-fonte-aumentar-diminuir.
-> Este comando cria a branch atividade-1-fonte-aumentar-diminuir e entra dentro dela para o desenvolvimento da atividade 1
-
-  ```bash
-	git checkout -b atividade-1-fonte-aumentar-diminuir
-  ```
-- Escreva o algoritmo no arquivo README.md.
-- Adicionado as modificações na banch atividade-1-fonte-aumentar-diminuir
 - 
-> Este comando adiciona as modificações na branch que voce esta.
-```bash
-	git add .
-```
-- Vamos comitar o arquivo com o comando abaixo. O comite serve para saber o que foi feito neste alteração
-```bash
-	git commit -m "Melhorar a usabilidade para quem tem baixa visão"
-```
-- Agora vamos enviar as modificações para o repositorio on-line (GitHub)
-```bash
-	git push -u origin atividade-1-fonte-aumentar-diminuir
-```
-### Abra uma new issue para sugerir a melhoria.
-- Copie a URL da sua branch fonte-aumentar-diminuir, vánavegue até o repositorio do professor, no canto direito no sinal de + clique em new issue, um modal va surgir clique em **Sugestão de melhoria** Preecher os campos, depois clique em create/criar
-**OPCIONAL**
-#### Colocar melhorias em codigo
-- Se quiser fique a vontadade para tentar criar o script para implantar as melhorias, depois é so seguir os comandos abaixo para atualizar.
-```bash
-git add .
-git commit -m "Melhorar a usabilidade para quem tem baixa visão codigo"
-git push -u origin atividade-1-fonte-aumentar-diminuir
-```
-
-## Atividade 2
-### Passo a passo para o Desafio  — Contraste
- > Este comando lista todas as branches (Deve aparecer aa branches main e fonte-aumentar-diminuir) neste momento
-  ```bash
-    git branch -a
-  ```
-  - Crie uma branch com o nome atividade-2-contraste.
-> Este comando cria a branch atividade-2-contraste e entra dentro dela para desenvolver a atividade 1
-  ```bash
-	git checkout -b atividade-2-contraste
-  ```
-	- Escreva o algoritmo no arquivo README.md.
-  > Escreva abaixo logo abaixo do fianl da atividade 1
-  - Adicionado as modificações na banch atividade-2-contraste
-> Este comando adiciona as modificações na branch que voce esta.
-```bash
-	git add .
-```
-- Vamos comitar o arquivo com o comando abaixo. O comite serve para saber o que foi feito neste atualização
-```bash
-	git commit -m "Melhorar a usabilidade para solução de contraste na tela"
-```
-- Agora vamos enviar as modificações para o repositorio on-line (GitHub)
-```bash
-	git push -u origin atividade-2-contraste
-```
-### Abra uma new issue para sugerir a melhoria.
-- Copie a URL da sua branch atividade-2-contraste, vánavegue até o repositorio do professor, no canto direito no sinal de + clique em new issue, um modal va surgir clique em **Sugestão de melhoria** Preecher os campos, depois clique em create/criar
-**OPCIONAL**
-#### Colocar melhorias em codigo
-- Se quiser fique a vontadade para tentar criar o script para implantar as melhorias, depois é so seguir os comandos abaixo para atualizar.
-```bash
-git add .
-git commit -m "Melhorar a usabilidade para solução de contraste na telo codigo"
-git push -u atividade-2-contraste
-```
-
-
-### DICAS EM VIDEO
-
-- Configurar usuário Git e fazer fork no GitHub
- ```bash
-https://www.youtube.com/watch?v=XR_-5ina1uo&list=PLEH2qNP53XGR2K2bngLRagsQIq5KlG7h5&index=2
-```
-- Criando uma copia para um repositorio git local, criar nova branch e enviar para no GitHub.
-```bash
-https://www.youtube.com/watch?v=2kLGCacycrU&list=PLEH2qNP53XGR2K2bngLRagsQIq5KlG7h5&index=3
-```
-- Criando uma nova issue
-```bash
-https://www.youtube.com/watch?v=13WN8wiATRc&list=PLEH2qNP53XGR2K2bngLRagsQIq5KlG7h5&index=4
-```
